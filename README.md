@@ -1,20 +1,29 @@
 ```
 haffi@localhost
 ---------------
-role        senior software engineer, Oxford UK
-currently   making cars feel close when they're a long way off
-transport   WebRTC, QUIC / WebTransport, RTP, gRPC, TCP / UDP
-network     NAT, UDP hole punching, firewalls, retransmissions
-debugging   tcpdump, pcaps, iperf3, finding the firewall that ate the UDP
-video       H.264 / H.265 / AV1, GStreamer, VideoToolbox, zero-copy pipelines
-backend     FastAPI, Postgres, Redis, iceoryx2
-infra       GCP, AWS, Cloudflare Workers, Kubernetes, Terraform
-fav metric  p99, because averages lie
+role       senior software engineer,
+           Oxford UK
+currently  making cars feel close when
+           they're a long way off
+transport  WebRTC, QUIC, WebTransport,
+           RTP, gRPC, TCP / UDP
+network    NAT, UDP hole punching,
+           firewalls, retransmissions
+debugging  tcpdump, pcaps, iperf3,
+           finding the firewall that
+           ate the UDP
+video      H.264, H.265, AV1,
+           GStreamer, VideoToolbox,
+           zero-copy pipelines
+backend    FastAPI, Postgres, Redis
+infra      Cloudflare Workers, GCP,
+           AWS, Kubernetes, Terraform
+fav metric p99, because averages lie
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" width="640" alt="Python and TypeScript: years by hand. Go and C++: started by hand, a lot more with agents. Rust: mostly with agents. Tests, benchmarks, profiling and load tests: always.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haffi96/haffi96/master/assets/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/haffi96/haffi96/master/assets/languages-light.svg" width="640" alt="Python and TypeScript: years by hand. Go and C++: started by hand, a lot more with agents. Rust: mostly with agents. Tests, benchmarks, profiling and load tests: always.">
 </picture>
 
 **Agent playground**
