@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 276" width="640" height="276" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">
+<title>Languages before and after coding agents, with testing and performance work throughout</title>
+<text x="116" y="18" fill="#9198a1">by hand</text><text x="380" y="18" fill="#9198a1">agents join in</text>
+<text x="0" y="53" fill="#f0f6fc">Python</text><path d="M116 39.0H360C385 39.0 390 39.0 420 39.0H640V57.0H420C390 57.0 385 57.0 360 57.0H116Z" fill="#1f6feb"/>
+<text x="0" y="87" fill="#f0f6fc">TypeScript</text><path d="M116 73.0H360C385 73.0 390 73.0 420 73.0H640V91.0H420C390 91.0 385 91.0 360 91.0H116Z" fill="#1f6feb"/>
+<text x="0" y="121" fill="#f0f6fc">Go</text><path d="M230 113.5H360C385 113.5 390 107.0 420 107.0H640V125.0H420C390 125.0 385 118.5 360 118.5H230Z" fill="#1f6feb"/>
+<text x="0" y="155" fill="#f0f6fc">C++</text><path d="M230 145.5H360C385 145.5 390 141.0 420 141.0H640V159.0H420C390 159.0 385 154.5 360 154.5H230Z" fill="#1f6feb"/>
+<text x="0" y="189" fill="#f0f6fc">Rust</text><path d="M345 183.0H360C385 183.0 390 175.0 420 175.0H640V193.0H420C390 193.0 385 185.0 360 185.0H345Z" fill="#1f6feb"/>
+<path d="M370 6V208" stroke="#9198a1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="0" y="241" fill="#f0f6fc">always</text><rect x="116" y="220" width="524" height="32" fill="#3fb950"/><text x="378.0" y="241" text-anchor="middle" fill="#0d1117">tests, benchmarks, profiling, load tests</text></svg>

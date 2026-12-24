@@ -1,26 +1,36 @@
+```
+haffi@localhost
+---------------
+role        senior software engineer, Oxford UK
+currently   making cars feel close when they're a long way off
+transport   WebRTC, QUIC / WebTransport, RTP, gRPC, TCP / UDP
+network     NAT, UDP hole punching, firewalls, retransmissions
+debugging   tcpdump, pcaps, iperf3, finding the firewall that ate the UDP
+video       H.264 / H.265 / AV1, GStreamer, VideoToolbox, zero-copy pipelines
+backend     FastAPI, Postgres, Redis, iceoryx2
+infra       GCP, AWS, Cloudflare Workers, Kubernetes, Terraform
+fav metric  p99, because averages lie
+```
 
-Backend developer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" width="640" alt="Python and TypeScript: years by hand. Go and C++: started by hand, a lot more with agents. Rust: mostly with agents. Tests, benchmarks, profiling and load tests: always.">
+</picture>
 
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/fastapi-109989?style=for-the-badge&logo=FASTAPI&logoColor=white" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" /> <img src="https://img.shields.io/badge/serverless-FD5750.svg?style=for-the-badge&logo=serverless&logoColor=black" /> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/> <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white"/>
-<br/>
-<img src="https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white" /> <img src="https://img.shields.io/badge/redis-CC0000.svg?&style=for-the-badge&logo=redis&logoColor=whit" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=for-the-badge&logo=rabbitmq&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/DATADOG-632CA6?style=for-the-badge&logo=datadog&logoColor=white" /> <img src="https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&logo=grafana&logoColor=orange&labelColor=F2F4F9" /> <img src="https://img.shields.io/badge/Prometheus-000000?style=for-the-badge&logo=prometheus&labelColor=000000" /> <img src="https://img.shields.io/badge/Sentry-black?style=for-the-badge&logo=Sentry&logoColor=#362D59"/>
-<!--
-**haffi96/haffi96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Agent playground**
 
-Here are some ideas to get you started:
+[haffidotdev](https://github.com/haffi96/haffidotdev) is where I see how far I can push agentic coding. Agents write most of the code, I make sure it's correct and fast:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [haffi.dev](https://haffi.dev) - my site
+- [agent-runner](https://github.com/haffi96/haffidotdev/tree/main/apps/agent-runner) - OpenCode in an on-demand Cloudflare container
+- [job-agent](https://github.com/haffi96/haffidotdev/tree/main/apps/job-agent) - helps with job applications
+- [tutor](https://github.com/haffi96/haffidotdev/tree/main/apps/tutor) - language tutor
+
+**Side quests**
+
+- [lk-latency](https://github.com/haffi96/lk-latency) - where the milliseconds go in a LiveKit video stream, stage by stage
+- [lazyiperf](https://github.com/haffi96/lazyiperf) - network testing TUI, for people who like lazygit
+- [livekit-dashboard](https://github.com/haffi96/livekit-dashboard) - watch LiveKit rooms and their WebRTC stats ([live](https://livekit-dashboard.haffi.dev/))
+- [prayer-automate-ha](https://github.com/haffi96/prayer-automate-ha) - mosque PDF timetable in, Home Assistant sensors out
+
+[haffi.dev](https://haffi.dev) · [LinkedIn](https://www.linkedin.com/in/haffimazhar)
