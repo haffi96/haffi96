@@ -24,7 +24,7 @@ fav metric  p99, because averages lie
 - [haffi.dev](https://haffi.dev) - my site
 - [agent-runner](https://github.com/haffi96/haffidotdev/tree/main/apps/agent-runner) - OpenCode in an on-demand Cloudflare container
 - [job-agent](https://github.com/haffi96/haffidotdev/tree/main/apps/job-agent) - helps with job applications
-- [tutor](https://github.com/haffi96/haffidotdev/tree/main/apps/tutor) - language tutor
+- [lingua](https://github.com/haffi96/haffidotdev/tree/main/apps/tutor) - language tutor
 
 **Side quests**
 
